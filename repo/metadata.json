@@ -1,0 +1,8 @@
+{
+  "name": "مدير الطلبات",
+  "description": "تطبيق ويب لتنظيم وإدارة طلبات العملاء مع إمكانية إرسال إشعارات عبر بوت تليجرام وتخصيص كامل للواجهة.",
+  "allowedOrigins": [
+    "https://api.telegram.org"
+  ],
+  "requestFramePermissions": []
+}
